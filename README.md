@@ -2,7 +2,7 @@
 
 Zhonghan Wang · [ORCID](https://orcid.org/0009-0005-0318-3804) · Preprint v1.0.0 · 25 December 2026
 
-[Paper](lonely-runner-height.pdf) · [LaTeX source](main.tex) · [Zenodo](https://doi.org/10.5281/zenodo.25623755) · [Research page](https://wangzhonghan311.github.io/research/lonely-runner-height/)
+[Paper](lonely-runner-height.pdf) · [LaTeX source](main.tex) · [Zenodo](https://doi.org/10.5281/zenodo.25623755) · [Hexagon v1](https://hexagonmath.org/2612.07685v1) · [Research page](https://wangzhonghan311.github.io/research/lonely-runner-height/)
 
 ## Result
 
