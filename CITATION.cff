@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the preprint."
+title: "An exponential height bound for the lonely runner conjecture"
+authors:
+  - family-names: Wang
+    given-names: Zhonghan
+    orcid: "https://orcid.org/0009-0005-0318-3804"
+version: 1.0.0
+date-released: 2026-12-25
+license: CC-BY-4.0
+url: "https://wangzhonghan311.github.io/research/lonely-runner-height/"
+repository-code: "https://github.com/Wangzhonghan311/lonely-runner-height"
+doi: "10.5281/zenodo.25623755"
